@@ -13,7 +13,7 @@
     "@kidboard/shared": "workspace:*",
     "hono": "^4.13.0",
     "ical.js": "2.2.1",
-    "timezones-ical-library": "3.0.0",
+    "timezones-ical-library": "3.2.0",
     "zod": "catalog:"
   },
   "devDependencies": {
